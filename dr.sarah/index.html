@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Sarah Mendes</title>
+    <link rel="icon" type="image/png" href="favicon-white.png">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="mobile-app">
+
+        <!-- HERO / PERFIL -->
+        <section class="hero">
+
+            <!-- Watermark Desktop -->
+            <div class="watermark-bg"></div>
+
+            <div class="hero-top-section">
+                <!-- IMAGEM PRINCIPAL -->
+                <div class="hero-img-wrapper">
+                    <picture>
+                        <source media="(min-width: 1024px)" srcset="hero.png.png">
+                        <img src="hero celular.png" class="hero-img" alt="Banner Dra. Sarah">
+                    </picture>
+                    <div class="fade-bottom"></div>
+                </div>
+            </div>
+
+
+
+            <!-- CONTEÚDO -->
+            <div class="hero-content">
+                <div class="links">
+
+                    <a href="https://www.instagram.com/drasarahmendes/" class="img-btn">
+                        <img src="instagram.png" alt="Instagram">
+                    </a>
+
+                    <a href="https://wa.me/message/L6WAIW3SSXGAK1" class="img-btn">
+                        <img src="agende sua consulta.png" alt="Agende sua Consulta">
+                    </a>
+
+                    <a href="https://maps.app.goo.gl/XBxzuwUMEkDiB1fS7" class="img-btn">
+                        <img src="como chegar.png" alt="Como Chegar">
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section class="sobre">
+            <div class="sobre-inner">
+
+                <div class="sobre-img-wrapper">
+                    <img src="sobre.png" class="sobre-img" alt="Dra. Sarah Mendes">
+                </div>
+
+                <div class="container">
+                    <h2>SOBRE A<br><strong>DRA. SARAH MENDES</strong></h2>
+
+                    <div class="subtitle">
+                        Cirurgiã-Dentista | Especialista em Harmonização Orofacial (HOF)
+                    </div>
+
+                    <p>
+                        Minha jornada começou com um grande sonho e muita resiliência. Aos 18 anos, optei por seguir a
+                        minha paixão pela odontologia, mesmo enfrentando grandes desafios e a dura rotina de noites sem
+                        dormir para conciliar os estudos com as adversidades da vida.
+                    </p>
+
+                    <p>
+                        Formei-me em 2020, em meio às incertezas da pandemia. O início foi marcado por muito suor:
+                        trabalhei em clínicas populares, enfrentando horas de ônibus diariamente e diárias que testavam
+                        a minha fé. Mas eu nunca desisti da missão de transformar sorrisos e vidas.
+                    </p>
+
+                    <p>
+                        Tudo mudou quando conheci o mundo da Harmonização Orofacial (HOF). Encontrei meu verdadeiro
+                        propósito e mergulhei de cabeça em especializações. Aos poucos, conquistei meu espaço, até
+                        finalmente inaugurar o meu próprio consultório exclusivo em 2023.
+                    </p>
+
+                    <p>
+                        Do chão da clínica popular ao brilho de um espaço próprio, minha história é movida pela coragem
+                        e pelo amor ao que faço. Hoje, utilizo toda a minha bagagem, técnica avançada e sensibilidade
+                        estética para entregar transformações reais e elevar a autoestima de quem confia no meu
+                        trabalho.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEPOIMENTOS -->
+        <section class="depoimentos">
+            <h2>NOSSOS <strong>PACIENTES</strong></h2>
+            <div class="carousel-wrapper">
+                <button class="carousel-btn left-btn" onclick="scrollCarousel(-1)">&#10094;</button>
+                <div class="depoimentos-container" id="depoimentos-container">
+                    <img src="dep1.png.png" alt="Depoimento 1">
+                    <img src="dep2.png.png" alt="Depoimento 2">
+                    <img src="dep3.png.png" alt="Depoimento 3">
+                    <img src="dep4.png.png" alt="Depoimento 4">
+                </div>
+                <button class="carousel-btn right-btn" onclick="scrollCarousel(1)">&#10095;</button>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="footer-inner">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="Logo Dra. Sarah">
+                </div>
+                <div class="footer-text">
+                    2026 - Todos os direitos reservados.<br>
+                    Desenvolvido por <a href="https://www.instagram.com/thepixeloo/" target="_blank">@thepixeloo</a>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- CAROUSEL SCRIPT -->
+    <script>
+        function scrollCarousel(direction) {
+            const container = document.getElementById('depoimentos-container');
+            const scrollAmount = 350; // Quantidade fixa para passar as imagens
+            container.scrollBy({
+                left: scrollAmount * direction,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+
+</html>
