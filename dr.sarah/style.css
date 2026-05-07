@@ -108,8 +108,8 @@ body {
     z-index: 2;
     padding: 0 25px 40px 25px;
     width: 100%;
-    background-color: #362821;
-    margin-top: -180px; /* Sobe os botões muito mais para anular a transparência da imagem hero */
+    background-color: transparent;
+    margin-top: -35px; /* Ajuste fino final para a posição dos botões */
 }
 
 .links {
@@ -288,7 +288,7 @@ body {
 .sobre-img-wrapper {
     width: 100%;
     order: 2;
-    margin-top: 20px; /* Add some space between text and image */
+    margin-top: -80px; /* Margem negativa para subir a imagem e compensar a área transparente */
 }
 
 .sobre-img {
